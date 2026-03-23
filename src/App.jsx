@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Avisos from "./components/Avisos";
+import Galeria from "./components/Galeria";
 import "./App.css";
 
 import threeDark from "./assets/3-dark.png";
@@ -34,8 +35,8 @@ function App() {
         />
       </div>
 
-      {/* 🔥 AVISOS AGORA EMBAIXO */}
       <Avisos darkMode={darkMode} />
+      <Galeria darkMode={darkMode} />
     </div>
   );
 }

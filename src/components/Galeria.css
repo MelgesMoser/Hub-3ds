@@ -1,0 +1,97 @@
+/* CONTAINER */
+.galeria {
+  width: 100%;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🔥 TÍTULO (AGORA VISÍVEL NOS DOIS MODOS) */
+.galeria-title {
+  font-size: 48px;
+  font-weight: bold;
+
+  color: transparent;
+  -webkit-text-stroke: 2px;
+
+  margin-bottom: 30px;
+  text-align: center; /* centralizado */
+}
+
+/* cor do contorno */
+.galeria.dark .galeria-title {
+  -webkit-text-stroke-color: #F1C971;
+}
+
+.galeria.light .galeria-title {
+  -webkit-text-stroke-color: #3E006B;
+}
+
+/* 🔥 GRID MOSAICO */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 220px 220px;
+  gap: 20px;
+}
+
+/* POSIÇÕES */
+.card-1 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.card-2 {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* 🔥 INVERTIDOS */
+.card-3 {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.card-4 {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+/* CARD */
+.galeria-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+/* IMAGEM */
+.galeria-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+  font-size: 32px;
+  color: white;
+  text-align: center;
+}
+
+/* DARK MODE */
+.galeria-card.dark .overlay {
+  background: rgba(62, 0, 107, 0.6);
+}
+
+/* LIGHT MODE */
+.galeria-card.light .overlay {
+  background: rgba(241, 201, 113, 0.6);
+}
