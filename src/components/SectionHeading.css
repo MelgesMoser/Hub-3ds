@@ -1,0 +1,43 @@
+.section-heading {
+  width: min(100%, 1220px);
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.section-kicker {
+  display: inline-block;
+  margin: 0 0 10px;
+  color: #f1c971;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.section-heading .section-title {
+  display: block;
+  width: 100%;
+  margin: 0 auto 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  text-align: center;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 2px #f1c971;
+}
+.section-heading .section-description {
+  margin: 0;
+  color: #ded5e5;
+  font-size: .94rem;
+  line-height: 1.55;
+  opacity: .82;
+}
+body.light .section-kicker { color: #6a3a88; }
+body.light .section-title { -webkit-text-stroke-color: #3e006b; }
+body.light .section-description { color: #554763; }
+@media (max-width: 750px) {
+  .section-heading { margin-bottom: 24px; }
+  .section-heading .section-title { font-size: clamp(30px, 8vw, 40px); -webkit-text-stroke-width: 1.5px; }
+}
