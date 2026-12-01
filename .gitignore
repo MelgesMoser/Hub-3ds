@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local environment and credentials
+.env*
+!.env.example
+client_secret*.json
+service-account*.json
+.firebase/
