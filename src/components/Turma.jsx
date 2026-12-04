@@ -6,6 +6,11 @@ const studentImages = import.meta.glob("../assets/alunos/*.png", {
   query: "?url",
   import: "default",
 });
+const destaqueImages = import.meta.glob("../assets/destaques/*.png", {
+  eager: true,
+  query: "?url",
+  import: "default",
+});
 const pessoasData = [
   {
     id: 1,
@@ -188,20 +193,56 @@ const pessoasData = [
     link: "#",
   },
 ];
-const destaques = pessoasData.slice(0, 3);
+const normalizeName = (name) => name
+  .normalize("NFD")
+  .replace(/[\u0300-\u036f]/g, "")
+  .toUpperCase()
+  .trim();
+
+const destaques = [
+  {
+    id: "paula",
+    name: "PAULA",
+    image: "../assets/destaques/PAULA.png",
+    objectPosition: "50% 28%",
+  },
+  {
+    id: "willians",
+    name: "WILLIANS",
+    image: "../assets/destaques/WILLIANS.png",
+    objectPosition: "50% 30%",
+  },
+  {
+    id: "patrick",
+    name: "PATRICK",
+    image: "../assets/destaques/PATRICK.png",
+    objectPosition: "50% 25%",
+  },
+].map((pessoa) => ({
+  ...pessoa,
+  imageUrl: destaqueImages[pessoa.image],
+  featured: true,
+}));
+
+const destaqueNames = new Set(destaques.map(({ name }) => normalizeName(name)));
+const turmaAnimada = pessoasData.filter(
+  ({ name }) => !destaqueNames.has(normalizeName(name)),
+);
+
 const Pessoa = ({ pessoa }) => {
   return (
     <a
       href={pessoa.link}
-      className="turma-card"
+      className={`turma-card${pessoa.featured ? " turma-card-destaque" : ""}`}
       target="_blank"
       rel="noopener noreferrer"
     >
       <div className="turma-avatar-container">
         <img
-          src={studentImages[pessoa.image.replace("/src/", "../")]}
+          src={pessoa.imageUrl || studentImages[pessoa.image.replace("/src/", "../")]}
           alt={pessoa.name}
           className="turma-avatar"
+          style={pessoa.objectPosition ? { objectPosition: pessoa.objectPosition } : undefined}
           loading="lazy"
         />
       </div>
@@ -224,10 +265,10 @@ const Turma = ({ mode = "dark" }) => {
       {/* PRIMEIRA LINHA - DIREITA PARA ESQUERDA */}
       <div className="turma-carousel">
         <div className="turma-track turma-track-left">
-          {pessoasData.map((pessoa) => (
+          {turmaAnimada.map((pessoa) => (
             <Pessoa key={`left-${pessoa.id}`} pessoa={pessoa} />
           ))}
-          {pessoasData.map((pessoa) => (
+          {turmaAnimada.map((pessoa) => (
             <Pessoa key={`left-clone-${pessoa.id}`} pessoa={pessoa} />
           ))}
         </div>
@@ -236,10 +277,10 @@ const Turma = ({ mode = "dark" }) => {
       {/* SEGUNDA LINHA - ESQUERDA PARA DIREITA */}
       <div className="turma-carousel">
         <div className="turma-track turma-track-right">
-          {pessoasData.map((pessoa) => (
+          {turmaAnimada.map((pessoa) => (
             <Pessoa key={`right-${pessoa.id}`} pessoa={pessoa} />
           ))}
-          {pessoasData.map((pessoa) => (
+          {turmaAnimada.map((pessoa) => (
             <Pessoa key={`right-clone-${pessoa.id}`} pessoa={pessoa} />
           ))}
         </div>
