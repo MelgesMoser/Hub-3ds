@@ -82,6 +82,24 @@
   cursor: pointer;
 }
 
+.turma-card-destaque {
+  width: 128px;
+  gap: 12px;
+}
+
+.turma-card-destaque .turma-avatar-container {
+  width: 104px;
+  height: 104px;
+  border-width: 3px;
+  box-shadow: 0 0 0 5px #f1c97118, 0 10px 26px #0005;
+}
+
+.turma-card-destaque .turma-nome {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
 .turma-section.light .turma-card {
   color: #3e006b;
 }
@@ -175,6 +193,13 @@
   }
   .turma-card {
     flex: 0 0 90px;
+  }
+  .turma-card-destaque {
+    flex: 0 0 104px;
+  }
+  .turma-card-destaque .turma-avatar-container {
+    width: 88px;
+    height: 88px;
   }
 }
 @media (max-width: 420px) {
