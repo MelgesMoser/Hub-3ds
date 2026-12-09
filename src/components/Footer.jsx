@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="contact-glass">
           <span className="contact-mark" aria-hidden="true">3º</span>
           <SectionHeading
-            kicker="3º DS · ETEC"
+            kicker="3º DS · Desenvolvimento de Sistemas"
             title="Ideias que viram projetos."
             description="Acompanhe a turma, descubra o que vem por aí e faça parte da nossa jornada em Desenvolvimento de Sistemas."
           />
