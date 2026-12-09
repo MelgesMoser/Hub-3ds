@@ -22,7 +22,7 @@ const pessoasData = [
     id: 2,
     name: "ALBERTINO",
     image: "/src/assets/alunos/ALBERTINO(PIXEL).png",
-    link: "#",
+    link: "https://github.com/Albertino5050/portifolio.git",
   },
   {
     id: 3,
@@ -40,7 +40,7 @@ const pessoasData = [
     id: 5,
     name: "CARLOS",
     image: "/src/assets/alunos/CARLOS(PIXEL).png",
-    link: "#",
+    link: "https://thecarloshenri.github.io/portifolio-carlos-/",
   },
   {
     id: 6,
@@ -58,7 +58,7 @@ const pessoasData = [
     id: 8,
     name: "ENZO",
     image: "/src/assets/alunos/ENZO(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/enzo-anselmo-sousa-742152364/",
   },
   {
     id: 9,
@@ -94,7 +94,7 @@ const pessoasData = [
     id: 14,
     name: "LEONARDO A.",
     image: "/src/assets/alunos/LEONARDO-A(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/leonardo-de-araujo-borges-0603a6364?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     id: 15,
@@ -106,19 +106,19 @@ const pessoasData = [
     id: 16,
     name: "LUANDER",
     image: "/src/assets/alunos/LUANDER(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/luander-c-9643b2454/",
   },
   {
     id: 17,
     name: "LUCAS",
     image: "/src/assets/alunos/LUCAS-D(PIXEL).png",
-    link: "#",
+    link: "https://lucasgx1.github.io/LucasDias/Dias.dev-V8.-Parte4-Cyberpunk/Dias.dev-V8.5-Parte4-Cyberpunk/index.html",
   },
   {
     id: 18,
     name: "LUCCA",
     image: "/src/assets/alunos/LUCCA(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/lucca-albanez-3b0a1936b/",
   },
   {
     id: 19,
@@ -130,13 +130,13 @@ const pessoasData = [
     id: 20,
     name: "MARCELO",
     image: "/src/assets/alunos/MARCELO(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/marcelohumilde-undefined-bb6251455",
   },
   {
     id: 21,
     name: "MATEUS P.",
     image: "/src/assets/alunos/MATHEUS-P(PIXEL).png",
-    link: "#",
+    link: "https://matheuspassiani11-afk.github.io/1/",
   },
   {
     id: 22,
@@ -148,7 +148,7 @@ const pessoasData = [
     id: 23,
     name: "MAURICIO",
     image: "/src/assets/alunos/MAURÍCIO(PIXEL).png",
-    link: "#",
+    link: "https://www.linkedin.com/in/mauricio-guilherme-327a1a36b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   },
   {
     id: 24,
@@ -160,13 +160,13 @@ const pessoasData = [
     id: 25,
     name: "MELYSSA",
     image: "/src/assets/alunos/MELYSSA-M(PIXEL).png",
-    link: "/src/Portfólios/Portfolio_Melyssa_Design_Original/index.html",
+    link: "https://melsamont.github.io/portfolio_Mel/",
   },
   {
     id: 26,
     name: "RICARDO",
     image: "/src/assets/alunos/RICARDO(PIXEL).png",
-    link: "#",
+    link: "https://ricardoafonso863.github.io/Portif-lio/",
   },
   {
     id: 27,
